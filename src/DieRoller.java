@@ -5,9 +5,9 @@ public class DieRoller {
     public static void main(String[] args) {
 
         String userContinue;
-        int randomNumber1;
-        int randomNumber2;
-        int randomNumber3;
+        int die1;
+        int die2;
+        int die3;
 
         do {
 
@@ -17,15 +17,15 @@ public class DieRoller {
 
             do {
                 Random random = new Random();
-                randomNumber1 = random.nextInt(1,7);
-                randomNumber2 = random.nextInt(1,7);
-                randomNumber3 = random.nextInt(1,7);
-                int randomSum = randomNumber1 + randomNumber2 + randomNumber3;
+                die1 = random.nextInt(1,7);
+                die2 = random.nextInt(1,7);
+                die3 = random.nextInt(1,7);
+                int dieSum = die1 + die2 + die3;
 
-                System.out.printf("%-4s\t\t%-4s\t\t%-4s\t\t%-4s\t\t%-4s\t\t\n", roll, randomNumber1, randomNumber2, randomNumber3, randomSum);
+                System.out.printf("%-4s\t\t%-4s\t\t%-4s\t\t%-4s\t\t%-4s\t\t\n", roll, die1, die2, die3, dieSum);
                 roll ++;
 
-            } while (!(randomNumber1 == randomNumber2 && randomNumber2 == randomNumber3));
+            } while (!(die1 == die2 && die2 == die3));
 
             System.out.print("\nPlay again? Y/N: ");
             Scanner in = new Scanner(System.in);
